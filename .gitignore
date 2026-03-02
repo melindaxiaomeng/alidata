@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Data and Outputs (uncomment if you want to include them)
+# data.json
+# *.xlsx
+# *.csv
+
+# System
+.DS_Store

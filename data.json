@@ -1,0 +1,4141 @@
+[
+  {"id": 1, "name": {
+    "code": 0,
+    "data": {
+        "hasVisibility": true,
+        "permission": null,
+        "pollKey": null,
+        "rowPermission": null,
+        "value": {
+            "columns": [
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbm7afr_fjet9c",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "ds"
+                            },
+                            "raw": null,
+                            "value": "2026-02-28 00:00:00"
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                }
+            ],
+            "extra": {
+                "description": null,
+                "extremeValues": []
+            },
+            "page": {
+                "count": 2523,
+                "limit": 20,
+                "offset": 20
+            },
+            "rows": [
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo045927"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "tiptopmob85_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "TR"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                },
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo045927"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "tiptopmob85_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "TR"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt_day|ratio-lastday",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV(日环比)"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                },
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo045927"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "wlarobisd_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "CZ"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                },
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo045927"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "wlarobisd_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "CZ"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt_day|ratio-lastday",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV(日环比)"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                },
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo045927"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "wlarobisd_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "TR"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                },
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo045927"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "wlarobisd_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "TR"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt_day|ratio-lastday",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV(日环比)"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                },
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo045927"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "zephyzeno5_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "TR"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                },
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo045927"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "zephyzeno5_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "TR"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt_day|ratio-lastday",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV(日环比)"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                },
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo045927"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "zhongya_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "TR"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                },
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo045927"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "zhongya_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "TR"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt_day|ratio-lastday",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV(日环比)"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                },
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo079574"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "chlaameomdm_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "BR"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                },
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo079574"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "chlaameomdm_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "BR"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt_day|ratio-lastday",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV(日环比)"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                },
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo079574"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "hulagirlbr5_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "BR"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                },
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo079574"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "hulagirlbr5_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "BR"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt_day|ratio-lastday",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV(日环比)"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                },
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo082231"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "aaronlengb1_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "JP"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                },
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo082231"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "aaronlengb1_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "JP"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt_day|ratio-lastday",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV(日环比)"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                },
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo082231"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "ableguideog_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "JP"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                },
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo082231"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "ableguideog_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "JP"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt_day|ratio-lastday",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV(日环比)"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                },
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo082231"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "adsants_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "JP"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                },
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo082231"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "adsants_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "JP"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt_day|ratio-lastday",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV(日环比)"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                },
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo082231"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "adsfevers_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "JP"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                },
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo082231"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "adsfevers_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "JP"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt_day|ratio-lastday",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV(日环比)"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                },
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo082231"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "arrivemoovit_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "JP"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                },
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo082231"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "arrivemoovit_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "JP"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt_day|ratio-lastday",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV(日环比)"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                },
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo082231"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "boosteradz_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "JP"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                },
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo082231"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "boosteradz_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "JP"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt_day|ratio-lastday",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV(日环比)"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                },
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo082231"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "casartrou52_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "JP"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                },
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo082231"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "casartrou52_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "JP"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt_day|ratio-lastday",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV(日环比)"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                },
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo082231"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "chevalierazj_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "JP"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                },
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo082231"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "chevalierazj_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "JP"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt_day|ratio-lastday",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV(日环比)"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                },
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo082231"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "connectinvs_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "JP"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                },
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo082231"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "connectinvs_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "JP"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt_day|ratio-lastday",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV(日环比)"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                },
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo082231"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "divaer_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "JP"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                },
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo082231"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "divaer_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "JP"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt_day|ratio-lastday",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV(日环比)"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                },
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo082231"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "flybirdad_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "JP"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                },
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo082231"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "flybirdad_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "JP"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt_day|ratio-lastday",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV(日环比)"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                },
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo082231"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "grenobleopx_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "JP"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                },
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo082231"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "grenobleopx_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "JP"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt_day|ratio-lastday",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV(日环比)"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                },
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo082231"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "hotadsmart_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "JP"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                },
+                {
+                    "cells": [
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcd2nds3_425vw6",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "campaign_id"
+                            },
+                            "raw": null,
+                            "value": "Melo082231"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcbliytr_jrlcz3",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "publisher_id"
+                            },
+                            "raw": null,
+                            "value": "hotadsmart_int"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj1i7_6o14v1",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "country_id"
+                            },
+                            "raw": null,
+                            "value": "JP"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblj46x_eu8jrq",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "os_type"
+                            },
+                            "raw": null,
+                            "value": "TOTAL"
+                        },
+                        {
+                            "dataType": null,
+                            "expand": null,
+                            "extend": null,
+                            "hasChildren": null,
+                            "id": null,
+                            "parentId": null,
+                            "props": {
+                                "description": null,
+                                "format": null,
+                                "guid": "mmcblk4s3_qo0akt_day|ratio-lastday",
+                                "hasPermission": true,
+                                "hidden": null,
+                                "label": "新激活UV(日环比)"
+                            },
+                            "raw": null,
+                            "value": null
+                        }
+                    ],
+                    "subtotal": false,
+                    "summaryType": null,
+                    "total": false
+                }
+            ],
+            "values": [
+                [
+                    {
+                        "v": "0"
+                    }
+                ],
+                [
+                    {
+                        "v": null
+                    }
+                ],
+                [
+                    {
+                        "v": null
+                    }
+                ],
+                [
+                    {
+                        "v": null
+                    }
+                ],
+                [
+                    {
+                        "v": "0"
+                    }
+                ],
+                [
+                    {
+                        "v": null
+                    }
+                ],
+                [
+                    {
+                        "v": null
+                    }
+                ],
+                [
+                    {
+                        "v": null
+                    }
+                ],
+                [
+                    {
+                        "v": "0"
+                    }
+                ],
+                [
+                    {
+                        "v": null
+                    }
+                ],
+                [
+                    {
+                        "v": "0"
+                    }
+                ],
+                [
+                    {
+                        "v": null
+                    }
+                ],
+                [
+                    {
+                        "v": null
+                    }
+                ],
+                [
+                    {
+                        "v": null
+                    }
+                ],
+                [
+                    {
+                        "v": "0"
+                    }
+                ],
+                [
+                    {
+                        "v": null
+                    }
+                ],
+                [
+                    {
+                        "v": "0"
+                    }
+                ],
+                [
+                    {
+                        "v": null
+                    }
+                ],
+                [
+                    {
+                        "v": null
+                    }
+                ],
+                [
+                    {
+                        "v": null
+                    }
+                ],
+                [
+                    {
+                        "v": "0"
+                    }
+                ],
+                [
+                    {
+                        "v": null
+                    }
+                ],
+                [
+                    {
+                        "v": "0"
+                    }
+                ],
+                [
+                    {
+                        "v": null
+                    }
+                ],
+                [
+                    {
+                        "v": "0"
+                    }
+                ],
+                [
+                    {
+                        "v": null
+                    }
+                ],
+                [
+                    {
+                        "v": "0"
+                    }
+                ],
+                [
+                    {
+                        "v": null
+                    }
+                ],
+                [
+                    {
+                        "v": "0"
+                    }
+                ],
+                [
+                    {
+                        "v": null
+                    }
+                ],
+                [
+                    {
+                        "v": "0"
+                    }
+                ],
+                [
+                    {
+                        "v": null
+                    }
+                ],
+                [
+                    {
+                        "v": null
+                    }
+                ],
+                [
+                    {
+                        "v": null
+                    }
+                ],
+                [
+                    {
+                        "v": "0"
+                    }
+                ],
+                [
+                    {
+                        "v": null
+                    }
+                ],
+                [
+                    {
+                        "v": "0"
+                    }
+                ],
+                [
+                    {
+                        "v": null
+                    }
+                ],
+                [
+                    {
+                        "v": "0"
+                    }
+                ],
+                [
+                    {
+                        "v": null
+                    }
+                ]
+            ]
+        }
+    },
+    "debugInfo": null,
+    "errorBizEntity": null,
+    "finalMessage": null,
+    "formatMessage": null,
+    "message": null,
+    "success": true,
+    "suggestion": null,
+    "traceId": "2101412217724232220472163ecc0f"
+}}
+]
