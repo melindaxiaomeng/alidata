@@ -12,3 +12,9 @@ venv/
 
 # System
 .DS_Store
+
+# PyInstaller Build Artifacts
+build/
+dist/
+*.spec
+.pyinstaller_config/
